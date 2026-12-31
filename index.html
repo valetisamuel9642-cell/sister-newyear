@@ -1,94 +1,224 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy New Year 2027 💗</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<title>A New Year Gift for Thabitha 💗</title>
+
 <style>
-:root{--pink:#d85b83;--deep:#a92f5c;--soft:#ffe8ef}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;overflow-x:hidden;color:#8f3b5b;font-family:Poppins,sans-serif;
-background:radial-gradient(circle at 50% 25%,#fff8fa 0,#ffe8ef 48%,#f5b9cb 100%);text-align:center}
-.page{position:relative;min-height:100vh;padding:30px 16px 55px;overflow:hidden}
-.topline{font-size:10px;letter-spacing:4px;font-weight:600;margin:8px 0 24px;color:#a95b75}
-.heart-wrap{width:min(78vw,340px);height:min(70vw,310px);margin:0 auto 12px;position:relative;display:grid;place-items:center}
-.heart-photo{width:68%;height:75%;object-fit:cover;object-position:center 35%;clip-path:path("M 150 270 C 130 250 10 165 10 85 C 10 10 105 -5 150 65 C 195 -5 290 10 290 85 C 290 165 170 250 150 270 Z");filter:drop-shadow(0 8px 12px #a43d6655)}
-.heart-border{position:absolute;inset:0;border:9px dotted #d85b83;border-radius:48% 48% 48% 48%;transform:rotate(45deg) scale(.76);pointer-events:none;box-shadow:0 0 0 5px #fff8}
-.rose-ring{position:absolute;inset:0;pointer-events:none}
-.rose{position:absolute;font-size:clamp(23px,6vw,34px);filter:drop-shadow(0 3px 3px #a52e4a55)}
-.r1{top:4%;left:14%}.r2{top:0;left:43%}.r3{top:7%;right:12%}.r4{top:42%;right:0}.r5{bottom:8%;right:17%}.r6{bottom:1%;left:42%}.r7{bottom:10%;left:12%}.r8{top:42%;left:0}
-.name{font:clamp(43px,11vw,66px) "Great Vibes",cursive;color:#bd4b70;margin:0}
-.subtitle{font:clamp(34px,9vw,54px) "Great Vibes",cursive;color:#c85c7d;margin:0 0 12px}
-.small{font:italic 13px Georgia,serif;color:#a65c72;margin:0 0 25px}
-.memory-btn,.music-btn{border:0;border-radius:30px;padding:12px 23px;background:linear-gradient(110deg,#f8c5b9,#e889a5);color:#7e3150;font-weight:600;box-shadow:0 5px 14px #a9436340;cursor:pointer}
-.music-btn{position:fixed;right:14px;top:14px;z-index:5;padding:9px 13px;font-size:12px;background:#fff4f7}
-.message{display:none;max-width:520px;margin:25px auto 0;padding:22px 20px;border:1px solid #f2b5c8;border-radius:22px;background:#fff9fbe8;box-shadow:0 8px 25px #a943631c;animation:rise .8s ease}
-.message.show{display:block}
-.message h2{font:35px "Great Vibes",cursive;margin:0 0 8px;color:#bd4b70}
-.message p{font-size:14px;line-height:1.8;margin:8px 0}
-.signature{font:25px "Great Vibes",cursive;color:#b43e66}
-.footer{margin-top:32px;font-size:11px;color:#a85d77}
-.petals{position:fixed;top:-30px;z-index:2;pointer-events:none;animation:fall linear forwards}
-@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(540deg);opacity:.15}}
-@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
-@media(min-width:700px){.page{padding-top:38px}.heart-wrap{margin-top:10px}}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff0f5, #ffe0eb);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+    color: #a64d70;
+    padding: 25px 12px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.top-text {
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 45px;
+}
+
+/* PHOTO FLOWER FRAME */
+.photo-frame {
+    width: 300px;
+    height: 300px;
+    position: relative;
+    margin: 0 auto 35px;
+    border: 8px dotted #d75a89;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #ffe0eb;
+    box-shadow: 0 8px 25px #d98ba855;
+}
+
+/* HEART-SHAPED PHOTO */
+.heart-photo {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center center;
+
+    clip-path: polygon(
+        50% 95%,
+        5% 50%,
+        0% 35%,
+        5% 18%,
+        15% 7%,
+        30% 5%,
+        50% 25%,
+        70% 5%,
+        85% 7%,
+        95% 18%,
+        100% 35%,
+        95% 50%
+    );
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(38px, 8vw, 65px);
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(32px, 7vw, 55px);
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.subtitle {
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+button {
+    border: none;
+    background: linear-gradient(90deg, #f7b4c7, #e98aab);
+    color: #783b58;
+    padding: 17px 30px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #d98ba855;
+}
+
+.message {
+    display: none;
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 22px;
+    line-height: 1.8;
+    background: #ffffffaa;
+    border-radius: 20px;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+.flower {
+    position: fixed;
+    top: -30px;
+    font-size: 22px;
+    animation: fall 8s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+@media (max-width: 400px) {
+    .photo-frame {
+        width: 270px;
+        height: 270px;
+    }
+}
 </style>
 </head>
+
 <body>
-<button class="music-btn" id="musicBtn">♫ Music: Off</button>
-<audio id="music" loop><source src="music/music.mp3" type="audio/mpeg"></audio>
-<main class="page">
-  <div class="topline">A NEW YEAR GIFT FOR YOU</div>
-  <div class="heart-wrap">
-   <img class="heart-photo" src="memory-1.jpg" alt="My sister">
-    <div class="heart-border"></div>
-    <div class="rose-ring" aria-hidden="true">
-      <span class="rose r1">🌹</span><span class="rose r2">🌸</span><span class="rose r3">🌹</span>
-      <span class="rose r4">🌸</span><span class="rose r5">🌹</span><span class="rose r6">🌸</span>
-      <span class="rose r7">🌹</span><span class="rose r8">🌸</span>
+
+<div class="container">
+
+    <p class="top-text">A NEW YEAR GIFT FOR YOU</p>
+
+    <div class="photo-frame">
+        <img
+            class="heart-photo"
+            src="memory-1.jpg"
+            alt="Thabitha"
+        >
     </div>
-  </div>
-  <h1 class="name" id="sisterName">Thabitha</h1>
-  <h2 class="subtitle">Happy New Year 2027</h2>
-  <p class="small">Something beautiful is inside...</p>
-  <button class="memory-btn" id="openMessage">Our memories together 💗</button>
-  <section class="message" id="message">
-    <h2>To my lovely sister</h2>
-    <p>May this New Year bring you happiness, peace, beautiful memories and countless reasons to smile. Thank you for being such a precious part of my life.</p>
-    <p>Whatever this year brings, always remember that your brother is cheering for you. Keep shining and keep smiling!</p>
-    <p class="signature">With lots of love,<br>Your Brother ❤️</p>
-  </section>
-  <div class="footer">Made with love, just for you 💗</div>
-</main>
+
+    <h1>Thabitha</h1>
+
+    <h2>Happy New Year 2027</h2>
+
+    <p class="subtitle">
+        Something beautiful is inside...
+    </p>
+
+    <button onclick="showMessage()">
+        Our memories together 💗
+    </button>
+
+    <div class="message" id="message">
+        <h3>Happy New Year, Thabitha! 💕</h3>
+        <p>
+            May this New Year bring you endless happiness,
+            beautiful memories and success.
+            You are a precious part of my life.
+            Always keep smiling!
+        </p>
+        <p>With lots of love, Your Brother ❤️</p>
+    </div>
+
+    <footer>
+        Made with love, just for you 💗
+    </footer>
+
+</div>
+
 <script>
-const music = document.getElementById('music');
-const musicBtn = document.getElementById('musicBtn');
-let playing = false;
-musicBtn.addEventListener('click', async () => {
-  if (!playing) {
-    try { await music.play(); playing = true; musicBtn.textContent = '♫ Music: On'; }
-    catch(e) { musicBtn.textContent = 'Add music/music.mp3'; }
-  } else {
-    music.pause(); playing = false; musicBtn.textContent = '♫ Music: Off';
-  }
-});
-document.getElementById('openMessage').addEventListener('click', () => {
-  document.getElementById('message').classList.toggle('show');
-});
-function makePetal(){
-  const p=document.createElement('span');
-  p.className='petals';
-  p.textContent=['🌸','🌺','💗','🌹'][Math.floor(Math.random()*4)];
-  p.style.left=Math.random()*100+'vw';
-  p.style.fontSize=(12+Math.random()*17)+'px';
-  p.style.setProperty('--drift',(Math.random()*180-90)+'px');
-  p.style.animationDuration=(7+Math.random()*8)+'s';
-  document.body.appendChild(p);
-  setTimeout(()=>p.remove(),16000);
+function showMessage() {
+    const message = document.getElementById("message");
+
+    if (message.style.display === "block") {
+        message.style.display = "none";
+    } else {
+        message.style.display = "block";
+    }
 }
-setInterval(makePetal,450);
+
+// Falling flowers
+const flowers = ["🌸", "🌹", "💮", "🌺"];
+
+for (let i = 0; i < 18; i++) {
+    const flower = document.createElement("div");
+
+    flower.className = "flower";
+    flower.textContent =
+        flowers[Math.floor(Math.random() * flowers.length)];
+
+    flower.style.left = Math.random() * 100 + "vw";
+    flower.style.animationDelay = Math.random() * 8 + "s";
+    flower.style.animationDuration = (5 + Math.random() * 6) + "s";
+
+    document.body.appendChild(flower);
+}
 </script>
+
 </body>
 </html>
