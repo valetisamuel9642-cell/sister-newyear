@@ -220,5 +220,29 @@ for (let i = 0; i < 18; i++) {
 }
 </script>
 
-</body>
+
+    <audio id="music" loop>
+    <source src="music/music.mpeg" type="audio/mpeg">
+</audio>
+
+<button onclick="toggleMusic()" id="musicBtn">
+    ♫ Music: Off
+</button>
+
+<script>
+function toggleMusic() {
+    const music = document.getElementById("music");
+    const btn = document.getElementById("musicBtn");
+
+    if (music.paused) {
+        music.play()
+            .then(() => btn.textContent = "♫ Music: On")
+            .catch(() => alert("Please check your music file location."));
+    } else {
+        music.pause();
+        btn.textContent = "♫ Music: Off";
+    }
+}
+</script>
+    </body>
 </html>
